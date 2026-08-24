@@ -20,10 +20,10 @@
     --ink:#0d0d0d;
   }
   *{margin:0;padding:0;box-sizing:border-box;}
-  body{
-    background:var(--cream);
-    font-family:'StretchPro', ;
-  }
+  body {
+  background: var(--cream);
+  font-family: 'Stretch Pro', sans-serif;
+}
   .top-bar{
     height:10px;
     background:var(--ink);
@@ -88,17 +88,16 @@
   .hero{
     padding:70px 48px 60px;
   }
-  .headline{
-    text-transform:uppercase;
-    .headline {
+  .headline {
   font-family: 'Stretch Pro', sans-serif;
+  text-transform: uppercase;
+  line-height: .92;
+  letter-spacing: -.01em;
+  font-size: clamp(56px, 10vw, 148px);
+  color: var(--blue);
+  text-align: center;
 }
-    line-height:.92;
-    letter-spacing:-.01em;
-    font-size:clamp(56px, 10vw, 148px);
-    color:var(--blue);
-    text-align:center;
-  }
+    
   .headline .row{display:block;white-space:nowrap;}
   .headline .accent{
     color:var(--lime);
